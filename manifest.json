@@ -1,7 +1,7 @@
 {
   "id": "ponysync",
   "name": "ponySync",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "minAppVersion": "1.11.4",
   "description": "Sincroniza tus vaults con cifrado de extremo a extremo en un servidor propio.",
   "author": "ponySync",
