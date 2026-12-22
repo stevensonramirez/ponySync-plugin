@@ -13,7 +13,7 @@ Requiere Obsidian 1.11.4 o posterior.
 3. Activa **ponySync** en **Plugins de comunidad**.
 4. En los ajustes de ponySync, toca **Conectar vault** y escribe la dirección de tu servidor, tu cuenta y la contraseña de cifrado del vault.
 
-BRAT avisa y descarga las versiones nuevas.
+Desde la 0.4.4, ponySync se actualiza solo: comprueba la firma de cada versión antes de instalarla. Se puede apagar en sus ajustes. BRAT solo hace falta para la primera instalación.
 
 **Sin BRAT:** descarga `main.js`, `manifest.json` y `styles.css` de la [última versión](../../releases/latest) en `<vault>/.obsidian/plugins/ponysync/` y reinicia Obsidian.
 
